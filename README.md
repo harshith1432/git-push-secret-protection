@@ -1,5 +1,7 @@
 # Git Push Secret Protection & GitHub Repository Security 🛡️
 
+[![CI](https://github.com/harshith1432/git-push-secret-protection/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/git-push-secret-protection/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 > **Strict Zero-Secret Enforcement, Pre-Push Sanitization & Automated GitHub Cloud Security.**  
 > *Prevents credential leaks, configures Secret Scanning and Push Protection, audits Dependabot CVEs, and manages CodeQL vulnerability remediation.*
 
